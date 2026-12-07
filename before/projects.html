@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>James | Projects</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div style="background:#1c1b19;color:#f6f4ef;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;text-align:center;padding:10px 16px;">Archived version of this site (before redesign) · <a href="../projects.html" style="color:#e0855a;">see current version</a></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html">JAMES STIERLE</a>
+      <div class="nav-links">
+        <a href="index.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a class="active" href="projects.html">Projects</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container projects-page">
+    <div class="page-intro">
+      <p class="eyebrow">PORTFOLIO</p>
+      <h1>Selected projects</h1>
+      <p>Selected work from my KLA internships and operating-systems coursework.</p>
+    </div>
+
+    <section class="project-detail" id="kla-rag">
+      <div class="detail-image"><img src="images/rtc_workflow.png" alt="Workflow diagram for the agentic bug diagnosis system"></div>
+      <div class="detail-copy">
+        <p class="tag">KLA · AI / ML</p>
+        <h2>Agentic Bug Diagnosis Workflow</h2>
+        <p>
+          An agentic retrieval-augmented generation workflow built to diagnose software
+          bugs using approximately 70,000 historical bug reports and their resolutions.
+        </p>
+        <ul>
+          <li>Created a semantic-search PostgreSQL database for resolved issues.</li>
+          <li>Built an MCP server for low-latency retrieval of similar bugs and solutions.</li>
+          <li>Reduced bug-triage investigation from hours or days to minutes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="project-detail reverse" id="kla-compression">
+      <div class="detail-image"><img src="images/compression_cnn.png" alt="CNN workflow for predicting wafer image compression formats"></div>
+      <div class="detail-copy">
+        <p class="tag">KLA · COMPUTER VISION</p>
+        <h2>Wafer Image Compression Predictor</h2>
+        <p>
+          A CNN-based ML application that predicts the optimal compression format for
+          high-resolution wafer images, helping identify opportunities to reduce storage.
+        </p>
+        <ul>
+          <li>Trained a convolutional neural network using Keras and TensorFlow.</li>
+          <li>Compared compression-format choices across wafer-image data.</li>
+          <li>Identified potential storage savings of hundreds of terabytes.</li>
+        </ul>
+        <div class="placeholder-note">Achieved consistent >95% accuracy across several wafer types.</div>
+      </div>
+    </section>
+
+    <section class="project-detail" id="systems">
+      <div class="detail-image"><img src="images/os_diagram.png" alt="Diagram of the operating systems components"></div>
+      <div class="detail-copy">
+        <p class="tag">SYSTEMS · C++</p>
+        <h2>Major OS Component Design</h2>
+        <p>
+          A collection of operating-systems components developed as part of advanced
+          OS coursework. The work focused on concurrency, scheduling, virtual
+          memory, filesystem design, synchronization, and rigorous testing.
+        </p>
+        <ul>
+          <li>Thread library with threads, mutexes, and condition variables.</li>
+          <li>Scheduler designed for single- and multi-CPU applications.</li>
+          <li>Pager supporting swap-backed and file-backed virtual pages.</li>
+          <li>Concurrent socket-served filesystem with reader/writer synchronization.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><span>James · Software & AI</span><span><a href="mailto:stierlej@umich.edu">stierlej@umich.edu</a> · <a href="tel:(734) 883-1875">(734) 883-1875</a> · <a href="https://www.linkedin.com/in/james-stierle">LinkedIn</a></span></div>
+  </footer>
+</body>
+</html>
