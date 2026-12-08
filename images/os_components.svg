@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img"><title>The three EECS 482 projects: a thread library, a pager, and a multithreaded file server.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c1b19"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8431c"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="145" y="40" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#a8431c" text-anchor="middle">project 1</text>
+<rect x="20" y="55" width="250" height="300" rx="4" fill="#f6f4ef" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="145" y="95" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="19" font-weight="600" fill="#1c1b19" text-anchor="middle">Thread library</text>
+<line x1="50" y1="115" x2="240" y2="115" stroke="#cfc9bc"/>
+<text x="145" y="155" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">threads, mutexes,</text>
+<text x="145" y="185" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">condition variables</text>
+<text x="145" y="215" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">(RAII)</text>
+<text x="145" y="275" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">scheduler for</text>
+<text x="145" y="305" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">single- and multi-CPU</text>
+<text x="435" y="40" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#a8431c" text-anchor="middle">project 2</text>
+<rect x="310" y="55" width="250" height="300" rx="4" fill="#f6f4ef" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="435" y="95" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="19" font-weight="600" fill="#1c1b19" text-anchor="middle">Pager</text>
+<line x1="340" y1="115" x2="530" y2="115" stroke="#cfc9bc"/>
+<text x="435" y="155" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">virtual memory manager</text>
+<text x="435" y="215" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">swap-backed and</text>
+<text x="435" y="245" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">file-backed pages</text>
+<text x="435" y="305" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">clock replacement</text>
+<text x="725" y="40" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#a8431c" text-anchor="middle">project 3</text>
+<rect x="600" y="55" width="250" height="300" rx="4" fill="#f6f4ef" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="725" y="95" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="19" font-weight="600" fill="#1c1b19" text-anchor="middle">File server</text>
+<line x1="630" y1="115" x2="820" y2="115" stroke="#cfc9bc"/>
+<text x="725" y="155" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">requests over sockets</text>
+<text x="725" y="215" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">request parsing,</text>
+<text x="725" y="245" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">inode traversal on disk</text>
+<text x="725" y="305" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#1c1b19" text-anchor="middle">reader/writer locks</text>
+<text x="440" y="388" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="14" font-weight="400" fill="#6b675f" text-anchor="middle" font-style="italic">All three written in C++ with a partner for EECS 482 (Operating Systems).</text>
+</svg>

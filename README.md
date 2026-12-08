@@ -18,10 +18,9 @@ A static, responsive portfolio website built with plain HTML and CSS.
 5. Select the `main` branch and `/ (root)` folder, then save.
 6. GitHub will provide the published site URL.
 
+`before/` holds the archived pre-redesign version that received instructor feedback.
+
 ## Before submitting
 
-- Replace the project-image placeholders with screenshots or diagrams.
-- Add repository/demo links where appropriate.
 - Review internship content against any applicable NDA before publishing.
-- Keep identifying contact information removed if you are using this as the course-only version.
 - Test every navigation link and anchor on desktop and mobile.

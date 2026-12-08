@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img"><title>Wafer image compression predictor: slices of 12-bit grayscale wafer images go into a CNN that picks JPEG-LS or JPEG-XL.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c1b19"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8431c"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="80" width="160" height="100" rx="4" fill="#f6f4ef" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="100.0" y="115.0" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="17" font-weight="600" fill="#1c1b19" text-anchor="middle">Wafer image</text>
+<text x="100.0" y="136.0" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#6b675f" text-anchor="middle">12-bit grayscale</text>
+<text x="100.0" y="157.0" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#6b675f" text-anchor="middle">high resolution</text>
+<rect x="225" y="80" width="150" height="100" rx="4" fill="#f6f4ef" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="300.0" y="125.5" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="17" font-weight="600" fill="#1c1b19" text-anchor="middle">Image slices</text>
+<text x="300.0" y="146.5" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#6b675f" text-anchor="middle">model input</text>
+<rect x="420" y="80" width="190" height="100" rx="4" fill="#f6f4ef" stroke="#a8431c" stroke-width="1.5"/>
+<text x="515.0" y="125.5" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="17" font-weight="600" fill="#1c1b19" text-anchor="middle">CNN classifier</text>
+<text x="515.0" y="146.5" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#6b675f" text-anchor="middle">Keras / TensorFlow</text>
+<rect x="680" y="30" width="180" height="80" rx="4" fill="#f6f4ef" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="770.0" y="65.5" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="17" font-weight="600" fill="#1c1b19" text-anchor="middle">JPEG-LS</text>
+<text x="770.0" y="86.5" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#6b675f" text-anchor="middle">current baseline</text>
+<rect x="680" y="150" width="180" height="80" rx="4" fill="#f6f4ef" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="770.0" y="185.5" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="17" font-weight="600" fill="#1c1b19" text-anchor="middle">JPEG-XL</text>
+<text x="770.0" y="206.5" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#6b675f" text-anchor="middle">open source, 12-bit</text>
+<line x1="180" y1="130" x2="223" y2="130" stroke="#1c1b19" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="375" y1="130" x2="418" y2="130" stroke="#1c1b19" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="610" y1="115" x2="678" y2="75" stroke="#1c1b19" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="610" y1="145" x2="678" y2="185" stroke="#1c1b19" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="645" y="135" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#6b675f" text-anchor="middle">or</text>
+<text x="440" y="270" font-family="Iowan Old Style, Charter, Georgia, Cambria, serif" font-size="14" font-weight="400" fill="#6b675f" text-anchor="middle" font-style="italic">Evaluated on sample images from customer and internal wafer recipes: over 95% accuracy.</text>
+</svg>

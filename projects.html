@@ -25,50 +25,79 @@
 
       <article class="project" id="kla-rag">
         <h2>Agentic bug diagnosis workflow</h2>
-        <p class="meta">KLA internship · AI/ML · Python, PostgreSQL, MCP</p>
-        <figure><img src="images/rtc_workflow.png" alt="Workflow diagram for the agentic bug diagnosis system"></figure>
+        <p class="meta">KLA internship · Broadband Plasma division · Python, PostgreSQL, MCP</p>
         <p>
-          An agentic retrieval-augmented generation workflow built to diagnose software
-          bugs using approximately 70,000 historical bug reports and their resolutions.
+          Engineers in KLA's Broadband Plasma (BBP) division track bugs and code changes in
+          IBM Rational Team Concert (RTC). When a new bug report comes in, the first step is
+          usually discovery: searching through previously resolved reports for a similar
+          problem that could point toward a fix. That search could take hours, days, or
+          even weeks.
         </p>
-        <ul>
-          <li>Created a semantic-search PostgreSQL database for resolved issues.</li>
-          <li>Built an MCP server for low-latency retrieval of similar bugs and solutions.</li>
-          <li>Reduced bug-triage investigation from hours or days to minutes.</li>
-        </ul>
+        <figure><img src="images/bug_diagnosis.svg" alt="Diagram: a new RTC is summarized by AI, embedded, and stored in a PostgreSQL vector database of about 70,000 resolved RTCs. An engineer's IDE coding agent queries an MCP server, which runs a vector similarity search and returns the top-n most similar RTCs."></figure>
+        <p>
+          This project lets engineers search that history by meaning instead of keywords.
+          As soon as a report is opened, an AI model summarizes it into a consistent format,
+          and the summary is embedded and stored in a PostgreSQL vector database on an
+          internal server holding about 70,000 resolved reports. Engineers don't need a
+          separate app: an MCP server gives the coding agent already in their IDE a set of
+          semantic search tools. Given a new report, the agent uses its embedding to find
+          the most similar past reports and how they were resolved, cutting the discovery
+          phase down to minutes.
+        </p>
       </article>
 
       <article class="project" id="kla-compression">
         <h2>Wafer image compression predictor</h2>
         <p class="meta">KLA internship · computer vision · Keras, TensorFlow</p>
-        <figure><img src="images/compression_cnn.png" alt="CNN workflow for predicting wafer image compression formats"></figure>
         <p>
-          A CNN-based ML application that predicts the optimal compression format for
-          high-resolution wafer images, helping identify opportunities to reduce storage.
+          KLA's inspection tools capture extremely high-resolution images of semiconductor
+          wafers, and that adds up to petabytes of stored image data. At that scale, even a
+          small improvement in compression saves a lot of storage.
         </p>
-        <ul>
-          <li>Trained a convolutional neural network using Keras and TensorFlow.</li>
-          <li>Compared compression-format choices across wafer-image data.</li>
-          <li>Identified potential storage savings of hundreds of terabytes.</li>
-        </ul>
-        <p class="result">Achieved consistent &gt;95% accuracy across several wafer types.</p>
+        <figure><img src="images/compression_predictor.svg" alt="Diagram: slices of a 12-bit grayscale wafer image go into a CNN classifier built with Keras and TensorFlow, which chooses between JPEG-LS, the current baseline, and JPEG-XL."></figure>
+        <p>
+          The images were stored with JPEG-LS by default. The only alternative that met our
+          requirements, being open source and supporting 12-bit images, was JPEG-XL, and
+          neither format wins on every image. I built a convolutional neural network in
+          Keras and TensorFlow that looks at slices of a 12-bit grayscale wafer image and
+          predicts which of the two formats will store it more efficiently.
+        </p>
+        <p>
+          I tested it on a large set of sample images from both customer and internal wafer
+          recipes, and it chose correctly more than 95% of the time. Across KLA's stored
+          data, the potential savings came to hundreds of terabytes.
+        </p>
       </article>
 
       <article class="project" id="systems">
         <h2>Operating system components</h2>
-        <p class="meta">coursework · systems · C++</p>
-        <figure><img src="images/os_diagram.png" alt="Diagram of the operating systems components"></figure>
+        <p class="meta">EECS 482 · partner projects · C++</p>
         <p>
-          A collection of operating systems components developed as part of advanced
-          OS coursework. The work focused on concurrency, scheduling, virtual
-          memory, filesystem design, synchronization, and rigorous testing.
+          EECS 482 (Introduction to Operating Systems) has some of the toughest projects at
+          Michigan. In three large projects, each done with a partner, we built core parts
+          of an operating system from scratch in C++.
         </p>
-        <ul>
-          <li>Thread library with threads, mutexes, and condition variables.</li>
-          <li>Scheduler designed for single- and multi-CPU applications.</li>
-          <li>Pager supporting swap-backed and file-backed virtual pages.</li>
-          <li>Concurrent socket-served filesystem with reader/writer synchronization.</li>
-        </ul>
+        <figure><img src="images/os_components.svg" alt="Diagram of the three EECS 482 projects: a thread library with a scheduler, a pager using clock replacement, and a file server using reader/writer locks."></figure>
+        <p>
+          <strong>Thread library.</strong> Threads, mutexes, and condition variables, using
+          RAII to manage their resources, plus a scheduler that runs on both single-CPU and
+          multi-CPU machines.
+        </p>
+        <p>
+          <strong>Pager.</strong> A virtual memory manager for swap-backed and file-backed
+          pages that uses the clock algorithm to decide which pages to evict.
+        </p>
+        <p>
+          <strong>File server.</strong> A multithreaded file server that takes requests over
+          network sockets, parses them, walks the on-disk inode structure, and uses
+          reader/writer locks so many requests can run safely at once.
+        </p>
+        <p>
+          The difficulty in all three was concurrency and edge cases: bugs that appear only
+          under certain interleavings, which we had to trace one step at a time to
+          understand. No other course has required such careful thinking from me, and getting
+          all three projects working is one of the things I'm proudest of from my degree.
+        </p>
       </article>
     </main>
 
