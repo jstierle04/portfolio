@@ -155,3 +155,7 @@ figure img { display: block; width: 100%; height: auto; border: 1px solid var(--
   dl, .row > dl, .cv-section dl { grid-template-columns: 1fr; gap: 0; }
   dd { margin-bottom: .6rem; }
 }
+
+/* Projects page: center the reading column inside the wider page frame */
+.projects-main > * { margin-left: auto; margin-right: auto; }
+main.projects-main > .project { max-width: var(--measure); }
