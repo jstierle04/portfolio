@@ -10,17 +10,6 @@
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #171614;
-    --ink: #e8e4dc;
-    --muted: #9b968c;
-    --rule: #34312c;
-    --accent: #e0855a;
-  }
-  figure img { filter: brightness(.92); }
-}
-
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
@@ -73,12 +62,19 @@ main > .project, main > .cv-section, main > .row { max-width: var(--wide); }
 
 /* Home intro */
 .intro {
-  display: grid; grid-template-columns: 13rem 1fr; gap: 2.5rem; align-items: start;
+  display: grid; grid-template-columns: 16rem 1fr; gap: 2.5rem; align-items: stretch;
   padding: 3.5rem 0 1rem;
   max-width: var(--wide);
 }
-.intro img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+/* The portrait stretches to the height of the text beside it; positioning the
+   image absolutely keeps its own size from affecting the row height. */
+.portrait { position: relative; }
+.portrait img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: 50% 25%; display: block;
+}
 .intro h1 { margin-bottom: .9rem; }
+.intro > div > :last-child { margin-bottom: 0; }
 .intro .contact { font-family: var(--mono); font-size: .8rem; margin-top: 1.2rem; }
 .contact a + a::before { content: "·"; color: var(--muted); margin: 0 .55em; display: inline-block; }
 
@@ -149,7 +145,7 @@ figure img { display: block; width: 100%; height: auto; border: 1px solid var(--
   body { font-size: 1.05rem; }
   .site-header { flex-direction: column; gap: .5rem; padding-top: 1.5rem; }
   .intro { grid-template-columns: 1fr; gap: 1.25rem; padding-top: 2rem; }
-  .intro img { width: 10rem; }
+  .portrait { width: 10rem; aspect-ratio: 4 / 5; }
   .intro h1 { font-size: 1.6rem; }
   .row, .cv-section { grid-template-columns: 1fr; gap: .75rem; }
   dl, .row > dl, .cv-section dl { grid-template-columns: 1fr; gap: 0; }
